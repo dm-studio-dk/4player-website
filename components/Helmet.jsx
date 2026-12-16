@@ -30,7 +30,14 @@ export default function Helmet({ page }) {
                 }
             />
             <meta name="og:title" content={page.seoTitle || page.title} />
-            <meta name="og:url" content={fullUrl(asPath)} />
+            <link
+                rel="canonical"
+                href={fullUrl(asPath.split(/[?#]/)[0])}
+            />
+            <meta
+                name="og:url"
+                content={fullUrl(asPath.split(/[?#]/)[0])}
+            />
             {image && <meta name="og:image" content={urlFor(image).url()} />}
             <meta name="og:site_name" content="4Player" />
             <meta

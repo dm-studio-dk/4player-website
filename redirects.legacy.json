@@ -1,0 +1,322 @@
+[
+    {
+        "source": "/job-karriere",
+        "destination": "/sparring-om-job"
+    },
+    {
+        "source": "/job-karriere/afklaringssamtale-job",
+        "destination": "/sparring-om-job"
+    },
+    {
+        "source": "/job-karriere/frivilligt-arbejde",
+        "destination": "/jobmuligheder"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder",
+        "destination": "/jobmuligheder"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/albjerg",
+        "destination": "/partner/albjerg"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/attrives",
+        "destination": "/partner/attrives"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/blue-water-shipping",
+        "destination": "/partner/blue-water-shipping"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/ejner-hessel",
+        "destination": "/partner/ejner-hessel"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/ernst-young",
+        "destination": "/partner/ernst-and-young"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/group-online",
+        "destination": "/partner/group-online"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/honestus-partners",
+        "destination": "/partner/honestus-and-partners"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/intomedia",
+        "destination": "/jobmuligheder"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/jysk",
+        "destination": "/partner/jysk"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/middelfart-sparekasse",
+        "destination": "/partner/middelfart-sparekasse"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/mpwr-consulting",
+        "destination": "/jobmuligheder"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/nykredit-spar-nord",
+        "destination": "/partner/nykredit-spar-nord"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/ordrestyring",
+        "destination": "/partner/ordrestyring"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/politi",
+        "destination": "/partner/politi"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/power",
+        "destination": "/partner/power"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/skjern-bank",
+        "destination": "/partner/skjern-bank"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/spar-nord",
+        "destination": "/partner/nykredit-spar-nord"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/stark",
+        "destination": "/partner/stark"
+    },
+    {
+        "source": "/job-karriere/jobmuligheder/tal-og-tanker",
+        "destination": "/partner/tal-og-tanker"
+    },
+    {
+        "source": "/job-karriere/jobsoegning-og-cv",
+        "destination": "/sparring-om-job"
+    },
+    {
+        "source": "/job-karriere/networking",
+        "destination": "/sparring-om-job"
+    },
+    {
+        "source": "/job-karriere/seminarer",
+        "destination": "/events"
+    },
+    {
+        "source": "/kontakt",
+        "destination": "/medarbejdere"
+    },
+    {
+        "source": "/mental-sundhed/bryd-tabuet",
+        "destination": "/er-du-i-mental-balance"
+    },
+    {
+        "source": "/mental-sundhed/er-du-i-mental-balance",
+        "destination": "/er-du-i-mental-balance"
+    },
+    {
+        "source": "/mental-sundhed/helpline",
+        "destination": "/sadan-far-du-hjaelp"
+    },
+    {
+        "source": "/mental-sundhed/saadan-faar-du-hjaelp",
+        "destination": "/sadan-far-du-hjaelp"
+    },
+    {
+        "source": "/om-4player",
+        "destination": "/hvem-er-4player"
+    },
+    {
+        "source": "/partnere",
+        "destination": "/bliv-partner"
+    },
+    {
+        "source": "/partnere/bliv-partner",
+        "destination": "/bliv-partner"
+    },
+    {
+        "source": "/tidligere-spiller",
+        "destination": "/sparring-om-job"
+    },
+    {
+        "source": "/uddannelse-og-udvikling",
+        "destination": "/sparring-om-uddannelse"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/afklaringssamtale",
+        "destination": "/sparring-om-uddannelse"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/lokale-uddannelsesmuligheder",
+        "destination": "/fleksible-uddannelser"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse",
+        "destination": "/fleksible-uddannelser"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/adhd-og-autismevejleder",
+        "destination": "/partner/adhd-og-autismevejleder"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/anatomi-fysiologi-og-sygdomslaere",
+        "destination": "/partner/anatomi-fysiologi-og-sygdomslaere"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/bachelor-in-international-business",
+        "destination": "/partner/international-business-e-ba"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/bygningskonstruktoer",
+        "destination": "/partner/bygningskonstruktor"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/coaching-module",
+        "destination": "/partner/coaching-module-english"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/finansbachelor",
+        "destination": "/partner/finansbachelor"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/finansoekonom",
+        "destination": "/partner/finansokonom"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/fysisk-traener",
+        "destination": "/partner/fysisk-traener"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/grundlaeggende-programmering",
+        "destination": "/partner/grundlaeggende-programmering"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/handelsoekonom",
+        "destination": "/partner/handelsokonom"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/hd-1-del",
+        "destination": "/partner/hd-1-del"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/hd-2-del",
+        "destination": "/partner/hd-2-del"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/hf-enkeltfag-lyngby",
+        "destination": "/partner/hf-lyngby"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/hf-enkeltfag-randers",
+        "destination": "/partner/hf-randers"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/hr-konsulent",
+        "destination": "/partner/hr-konsulent"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/indretningsuddannelser",
+        "destination": "/partner/indretningsuddannelser"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/international-handel-og-markedsfoering",
+        "destination": "/partner/international-handel-og-markedsforing"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/international-hospitality-management",
+        "destination": "/partner/international-hospitality-management"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/international-master-of-business-coaching",
+        "destination": "/partner/international-master-of-business-coaching"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/international-transport-og-logistik",
+        "destination": "/partner/international-transport-og-logistik"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/kostvejleder",
+        "destination": "/partner/kostvejleder"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/kropsterapeut",
+        "destination": "/partner/kropsterapeut"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/laerer",
+        "destination": "/partner/laerer"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/ledelse-og-coaching",
+        "destination": "/partner/ledelse-forhandling-og-coaching"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/logistikoekonom",
+        "destination": "/partner/logistikokonom"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/markedsfoeringsoekonom",
+        "destination": "/partner/markedsforingsokonom"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/medier-kommunikation",
+        "destination": "/partner/medier-og-kommunikation"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/personlig-traener-2",
+        "destination": "/partner/personlig-traener"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/positiv-psykologi-vejleder",
+        "destination": "/partner/positiv-psykologi-vejleder"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/serviceoekonom",
+        "destination": "/partner/service-og-oplevelsesokonom"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/socialraadgiver",
+        "destination": "/partner/socialradgiver"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/sport-management",
+        "destination": "/partner/sport-management"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/sprogundervisning",
+        "destination": "/partner/sprogundervisning"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/online-uddannelse/sygeplejerske",
+        "destination": "/partner/sygeplejerske"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/personlig-udvikling",
+        "destination": "/personlig-udvikling"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/su-og-finansiering-af-uddannelse",
+        "destination": "/sparring-om-uddannelse"
+    },
+    {
+        "source": "/uddannelse-og-udvikling/su-og-bruttoloensordning",
+        "destination": "/sparring-om-uddannelse"
+    },
+    {
+        "source": "/nyheder",
+        "destination": "/"
+    },
+    {
+        "source": "/sitemap_index.xml",
+        "destination": "/sitemap.xml"
+    },
+    {
+        "source": "/page-sitemap.xml",
+        "destination": "/sitemap.xml"
+    },
+    {
+        "source": "/post-sitemap.xml",
+        "destination": "/sitemap.xml"
+    }
+]
