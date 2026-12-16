@@ -1,4 +1,5 @@
 const { withSentryConfig } = require("@sentry/nextjs")
+const legacyRedirects = require("./redirects.legacy.json")
 
 const IS_PRODUCTION = process.env.NODE_ENV === "production"
 
@@ -25,6 +26,11 @@ module.exports = {
                 destination: "/404",
                 permanent: true,
             })
+        }
+
+        // Old 4-player.dk URLs (client redirect sheet + old sitemap) -> new pages
+        for (const { source, destination } of legacyRedirects) {
+            redirects.push({ source, destination, statusCode: 301 })
         }
 
         redirects.push({

@@ -2,9 +2,9 @@
 const previewSecret = process.env.SANITY_STUDIO_PREVIEW_SECRET || ""
 
 // Replace `remoteUrl` with your deployed Next.js site
-const devUrl = `https://4player-website.netlify.app`
+const devUrl = `https://4-player.dk`
 const localUrl = `http://localhost:3000`
-const prodUrl = `https://4player-website.netlify.app`
+const prodUrl = `https://4-player.dk`
 
 export default function resolveProductionUrl(doc) {
     if (doc?.slug?.current) {
