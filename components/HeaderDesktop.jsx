@@ -53,8 +53,8 @@ export default function HeaderDesktop({
                     "-translate-y-full": !visible,
                 },
             )}>
-            <div className="inner flex items-center justify-between w-full container mx-auto relative">
-                <div className="logo">
+            <div className="inner grid grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-center gap-x-4 w-full max-w-[1680px] mx-auto px-4 lg:px-6 xl:px-16">
+                <div className="logo justify-self-start">
                     <Link href="/">
                         <img 
                             src="/assets/images/4player-logo.svg" 
@@ -63,7 +63,7 @@ export default function HeaderDesktop({
                         />
                     </Link>
                 </div>
-                <nav className="hidden lg:flex items-center space-x-8 text-sm absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+                <nav className="hidden lg:flex items-center space-x-2 min-[1152px]:space-x-5 xl:space-x-6 min-[1440px]:space-x-8 text-sm justify-self-center">
                     {navigation.map((item) => (
                         <HeaderItem
                             key={item.label}
@@ -73,7 +73,7 @@ export default function HeaderDesktop({
                         />
                     ))}
                 </nav>
-                <div className="flex items-center space-x-4">
+                <div className="flex items-center space-x-4 justify-self-end">
                     <Link href="/" className="emblem self-center relative">
                         {/* Removed old SPFO marks */}
                     </Link>
