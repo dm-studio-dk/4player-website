@@ -3,6 +3,11 @@ import { Fragment } from "react"
 
 export default function ModuleArticleList({ module }) {
     const { title, articles } = module
+    const visibleArticles = (articles || []).filter((article) => article)
+
+    if (!visibleArticles.length) {
+        return null
+    }
 
     return (
         <div className="module-wrapper">
@@ -14,7 +19,7 @@ export default function ModuleArticleList({ module }) {
                 </div>
             </div>
             <div className="episode-container mt-12">
-                {articles.map((article) => (
+                {visibleArticles.map((article) => (
                     <Fragment key={article._id}>
                         <ArticleListItem article={article} />
                         <div className="container mx-auto">
